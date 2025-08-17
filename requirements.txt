@@ -1,0 +1,6 @@
+# Project requirements
+langchain
+langgraph
+google-generativeai
+pandas
+python-dotenv
